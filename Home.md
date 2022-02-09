@@ -6,4 +6,4 @@ This project has now been released officially on the Fantasy Grounds store, wher
 
 [Download the latest version of the extension here](https://github.com/MCDMFG/KingdomsAndWarfare/releases/latest/download/KingdomsAndWarfare.ext) and [[install/activate it in Fantasy Grounds|Installation]]
 
-This project is a joint effort by Saagael and MeAndUnique from the MCDM community.
+This project is a joint effort by Saagael and MeAndUnique from the MCDM community with permission from MCDM.
