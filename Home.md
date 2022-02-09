@@ -4,6 +4,6 @@ This extension for fantasy grounds allows you to utilize nearly all of the new r
 
 This project has now been released officially on the Fantasy Grounds store, where it is bundled with all of the content from Kingdoms and Warfare. The product for purchase can be [found here](https://www.fantasygrounds.com/store/product.php?id=IPFG5EMCDMKW). The extension released on the fantasy grounds store is the same as the one in this repo, so the wiki will work for both.
 
-[Download the latest version of the extension here](https://github.com/MCDMFG/KingdomsAndWarfare/releases/latest/download/UnofficialKingdomsAndWarfare.ext) and [[install/activate it in Fantasy Grounds|Installation]]
+[Download the latest version of the extension here](https://github.com/MCDMFG/KingdomsAndWarfare/releases/latest/download/KingdomsAndWarfare.ext) and [[install/activate it in Fantasy Grounds|Installation]]
 
 This project is a joint effort by Saagael and MeAndUnique from the MCDM community.
